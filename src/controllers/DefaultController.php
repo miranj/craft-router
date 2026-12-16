@@ -543,9 +543,10 @@ class DefaultController extends Controller
             
             case 'uri':
             case 'uris':
-                return array_map(function ($slug) {
+                // drop URIs that don't match any element
+                return array_values(array_filter(array_map(function ($slug) {
                     return Craft::$app->elements->getElementByUri($slug, null, true);
-                }, $slugs);
+                }, $slugs)));
         }
         
         

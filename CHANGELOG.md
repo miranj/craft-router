@@ -4,6 +4,13 @@ Release notes for the Router Craft CMS plugin.
 
 
 
+## Unreleased
+
+### Fixed
+- Fixed a bug where `uri` and `uris` filters would fail with an error, instead of a 404, when no matching element was found.
+
+
+
 ## 1.7.0 - 2025-11-28
 
 ### Added
