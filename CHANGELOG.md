@@ -6,6 +6,9 @@ Release notes for the Router Craft CMS plugin.
 
 ## Unreleased
 
+### Added
+- Added support for `illuminate/collections` 11.
+
 ### Fixed
 - Fixed a bug where `uri` and `uris` filters would fail with an error, instead of a 404, when no matching element was found.
 
